@@ -1,0 +1,60 @@
+name: BookMyShow Monitor
+
+# GitHub ka minimum cron 5 min hai, lekin short intervals par runs
+# delay/skip ho sakte hain. 30 min safe hai. Chaho to */15 kar do
+# (public repo par minutes unlimited hote hain).
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bms-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python setup
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install playwright beautifulsoup4 requests
+          playwright install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y xvfb
+
+      - name: Check BookMyShow
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          # Headful + xvfb Cloudflare ke liye zyada reliable hota hai.
+          # Agar phir bhi problem ho to isko "true" karo aur
+          # neeche wala xvfb-run hata do.
+          HEADLESS: "false"
+        run: xvfb-run -a python doom2_actions.py --once
+
+      # Har run ke baad state wapas repo me commit karo,
+      # warna next run ko pata nahi chalega ki pehle kya tha.
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add doom_state_v2.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "state: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
