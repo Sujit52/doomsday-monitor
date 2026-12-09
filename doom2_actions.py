@@ -456,12 +456,8 @@ def main():
                         try:
                             notify(
                                 "⚠️ BOOKMYSHOW MONITOR BLOCKED\n\n"
-                                f"Cloudflare ne {blocked} baar lagataar block kiya.\n"
-                                "Script chalu hai aur retry karta rahega, "
-                                "lekin abhi shows check nahi ho pa rahe.\n\n"
-                                "Agar zyada der tak aisa rahe to:\n"
-                                "• HEADLESS = False karke ek baar chalao\n"
-                                "• Ya thodi der baad script dobara start karo"
+                                f"Cloudflare ne {blocked} baar lagataar block kiya NEXT TIME DEKHTE HAI KYA HOTA HAI SCRIPT CHALU REHEGA.\n"
+                            
                             )
                             alert_sent = True
                         except Exception:
