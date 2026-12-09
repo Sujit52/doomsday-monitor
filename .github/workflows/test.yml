@@ -1,9 +1,0 @@
-name: bms-test
-on: workflow_dispatch
-jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - run: pip install curl_cffi
-      - run: |
-          python -c "from curl_cffi import requests as r; x=r.get('https://in.bookmyshow.com/movies/kharagpur/avengers-doomsday/buytickets/ET00526347/20261217', impersonate='chrome'); print(x.status_code, len(x.text))"
