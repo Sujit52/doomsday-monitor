@@ -1,4 +1,4 @@
-name: BookMyShow Monitor
+name: BookMyShow Monitor2
 
 # GitHub ka minimum cron 5 min hai, lekin short intervals par runs
 # delay/skip ho sakte hain. 30 min safe hai. Chaho to */15 kar do
