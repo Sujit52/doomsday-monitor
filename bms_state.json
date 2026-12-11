@@ -1,7 +1,7 @@
 {
   "Bombay Cineplex: Kharagpur | 04:15 PM | 2K LASER ATMOS": {
     "attributes": "2K LASER ATMOS",
-    "available": true,
+    "available": false,
     "datetime": "202612171615",
     "session": "28522",
     "time": "04:15 PM",
