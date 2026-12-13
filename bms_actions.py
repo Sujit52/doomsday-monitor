@@ -401,8 +401,8 @@ def main():
             notify(
                 "⚠️ BookMyShow API check failed\n\n"
                 f"Error: {last_error}\n\n"
-                "Agar 403 hai to Cloudflare GitHub ke IP ko block kar "
-                "raha hai. Us case me Termux/laptop par monitor chalao."
+                "Cloudflare IP ko block kar "
+                "raha hai. Lagbhag sare ip block ho chuka hai.Still trying to bypass! patch.lua relaunch kar raha hu, agar phir bhi error aata hai toh manually action run karna padega."
             )
         except Exception:
             pass
