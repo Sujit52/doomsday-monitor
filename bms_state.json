@@ -1,4 +1,12 @@
 {
+  "Bombay Cineplex: Kharagpur | 02:30 PM | 2K LASER DOLBY 7.1.2": {
+    "attributes": "2K LASER DOLBY 7.1.2",
+    "available": false,
+    "datetime": "202612171430",
+    "session": "28613",
+    "time": "02:30 PM",
+    "venue": "Bombay Cineplex: Kharagpur"
+  },
   "Bombay Cineplex: Kharagpur | 04:15 PM | 2K LASER ATMOS": {
     "attributes": "2K LASER ATMOS",
     "available": false,
