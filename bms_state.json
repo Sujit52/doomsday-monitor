@@ -23,36 +23,12 @@
     "time": "07:00 PM",
     "venue": "Bombay Cineplex: Kharagpur"
   },
-  "Bombay Cineplex: Kharagpur | 08:45 AM | 2K LASER DOLBY 7.1.2": {
-    "attributes": "2K LASER DOLBY 7.1.2",
-    "available": false,
-    "datetime": "202612170845",
-    "session": "28609",
-    "time": "08:45 AM",
-    "venue": "Bombay Cineplex: Kharagpur"
-  },
   "Bombay Cineplex: Kharagpur | 09:10 PM | 2K LASER DOLBY 7.1.2": {
     "attributes": "2K LASER DOLBY 7.1.2",
-    "available": false,
+    "available": true,
     "datetime": "202612172110",
     "session": "28611",
     "time": "09:10 PM",
-    "venue": "Bombay Cineplex: Kharagpur"
-  },
-  "Bombay Cineplex: Kharagpur | 10:45 AM | 2K LASER ATMOS": {
-    "attributes": "2K LASER ATMOS",
-    "available": false,
-    "datetime": "202612171045",
-    "session": "28521",
-    "time": "10:45 AM",
-    "venue": "Bombay Cineplex: Kharagpur"
-  },
-  "Bombay Cineplex: Kharagpur | 11:30 AM | 2K LASER DOLBY 7.1.2": {
-    "attributes": "2K LASER DOLBY 7.1.2",
-    "available": false,
-    "datetime": "202612171130",
-    "session": "28610",
-    "time": "11:30 AM",
     "venue": "Bombay Cineplex: Kharagpur"
   }
 }
