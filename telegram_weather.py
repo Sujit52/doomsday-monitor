@@ -50,7 +50,7 @@ def build_message(r):
 
 def send(text):
     token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
-    chat_id = os.environ["TELEGRAM_CHAT_ID"].strip()
+    chat_id = os.environ["TELEGRAM_CHAT_IDS"].strip()
     try:
         resp = requests.post(
             f"https://api.telegram.org/bot{token}/sendMessage",
