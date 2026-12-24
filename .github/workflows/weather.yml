@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python telegram_weather.py
+      - run: python 1telegram_weather.py
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
